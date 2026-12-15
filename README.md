@@ -1,5 +1,7 @@
 # TradeFrame
 
+By [Zoeb Nomi](https://www.zoebnomi.com/?utm_source=github&utm_medium=readme&utm_campaign=tradeframe), AI product manager.
+
 A personal trading operating system: automated reflexes, AI judgment, human (or algorithmic) execution — with risk management as the first-class module. Two books, one risk standard: a **US equities book** (live; fully automated analysis, human one-tap execution) and an **India equities book** (in build; algorithmic execution via broker API).
 
 **📖 Interactive system guide:** https://zoeb-nomi.github.io/tradeframe/ *(sanitized public edition — operational identifiers deliberately absent)*
